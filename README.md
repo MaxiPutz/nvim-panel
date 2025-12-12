@@ -1,31 +1,12 @@
-# panel.nvim
+# nvim-panel
 
-`panel.nvim` is a minimal **command panel / launcher** for Neovim.
+`nvim-panel` is a minimal **command panel / launcher** for Neovim.
 
 It opens a simple scratch buffer inside a **normal split or tab** and lets you trigger actions via **single-key shortcuts**.
 
 No floating windows.  
 No UI framework.  
 Just text, splits and keymaps.
-
----
-
-## Philosophy
-
-- ❌ No floating windows
-- ❌ No layout engine
-- ❌ No HTML / DOM abstraction
-- ✅ Pure Neovim primitives
-- ✅ Predictable behavior
-- ✅ User controls layout
-
-Think of it as:
-
-- a **command palette**
-- a **launcher**
-- a lightweight alternative to **which-key** for custom workflows
-
----
 
 ## How it works
 
@@ -37,10 +18,6 @@ Think of it as:
 3. `panel.open()` renders the descriptions into a **scratch buffer**
 4. All keymaps are **buffer-local** and only active while the panel is open
 
-> **Important:**  
-> `panel.nvim` does **not** manage splits or tabs.  
-> This is intentional.  
-> You decide **where** the panel opens (tab, split, vsplit).
 
 ---
 
@@ -51,7 +28,7 @@ return {
   dir = "/Users/max/workspace/panel",
 
   dependencies = {
-    { "MunifTanjim/nui.nvim" },
+    { "nvim-tree/nvim-tree.lua" },
     { "nvim-telescope/telescope.nvim" },
     { "nvim-lua/plenary.nvim" },
   },
@@ -120,29 +97,6 @@ Typical flow:
 2. Select an action
 3. Panel closes
 4. Target UI takes over (Explorer, Telescope, Terminal, …)
-
-This avoids focus issues and keeps behavior predictable.
-
----
-
-## What panel.nvim is NOT
-
-- ❌ A file explorer
-- ❌ A floating UI
-- ❌ A layout manager
-- ❌ A replacement for Telescope or lazygit
-
----
-
-## Roadmap (Ideas)
-
-- Centered / styled text rendering
-- Resize-aware re-rendering
-- Highlighted triggers
-- Optional floating mode
-- Cursor-based navigation (j/k + Enter)
-
----
 
 ## License
 
