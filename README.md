@@ -42,7 +42,6 @@ return {
           trigger = "e",
           desc = "e → File Explorer (nvim-tree)",
           action = function()
-            vim.cmd("close")
             vim.cmd("NvimTreeOpen")
           end,
         },
@@ -50,7 +49,6 @@ return {
           trigger = "f",
           desc = "f → Find Files (Telescope)",
           action = function()
-            vim.cmd("close")
             require("telescope.builtin").find_files()
           end,
         },
@@ -58,7 +56,6 @@ return {
           trigger = "t",
           desc = "t → Terminal",
           action = function()
-            vim.cmd("close")
             vim.cmd("terminal")
           end,
         },
