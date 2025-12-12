@@ -25,7 +25,7 @@ Just text, splits and keymaps.
 
 ```lua
 return {
-  dir = "/Users/max/workspace/panel",
+ "MaxiPutz/nvim-panel",
 
   dependencies = {
     { "nvim-tree/nvim-tree.lua" },
