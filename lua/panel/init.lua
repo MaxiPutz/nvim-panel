@@ -40,7 +40,6 @@ function M.open()
   -- Keymaps pro Item
   for _, item in ipairs(M.items) do
     vim.keymap.set("n", item.trigger, function()
-      --vim.cmd("close")
       item.action()
     end )
   end
