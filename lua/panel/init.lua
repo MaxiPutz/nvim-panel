@@ -38,11 +38,16 @@ function M.open()
   vim.bo[buf].modifiable = false
 
   -- Keymaps pro Item
-  for _, item in ipairs(M.items) do
-    vim.keymap.set("n", item.trigger, function()
-      item.action()
-    end )
-  end
+	for _, item in ipairs(M.items) do
+		vim.keymap.set("n", item.trigger, function()
+			item.action()
+		end, {
+		buffer = buf,
+		silent = true,
+		noremap = true,
+		nowait = true,
+	})
+	end
 
   -- Close
   vim.keymap.set("n", "q", function()
